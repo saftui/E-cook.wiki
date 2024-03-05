@@ -1,9 +1,11 @@
 Aplikacja będzie dotyczyła gotowania. Nazwa - E|cook.
 
+
 Wykonawcami są:
 1. Mariia Lozovykova 
 2. Dmytro Segeda
 3. Yaraslau Sinkevich
+
 
 Funkcjonalność:
 1. Możliwość założenia własnego konta.
